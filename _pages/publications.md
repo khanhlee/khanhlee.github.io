@@ -5,14 +5,23 @@ permalink: /publications/
 author_profile: true
 ---
 
-Full publication list at [(Google Scholar Profile)](https://scholar.google.com/citations?user=4c7lOjIAAAAJ&hl=en)
+Selected papers from AIBioMed Lab. For the full list, see [Google Scholar](https://scholar.google.com/citations?user=4c7lOjIAAAJ&hl=en).
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+## 2026
 
-{% include base_path %}
+- [GRASSP: RNA language models for RNA–small molecule binding site prediction](https://doi.org/10.1093/bioinformatics/btag638) · *Bioinformatics*
+- [Robust prediction of drug interactions using chemical descriptors](https://doi.org/10.1038/s41746-026-03025-2) · *npj Digital Medicine*
+- [3DICE: Interpretable 3D learning for drug–target interaction prediction](https://doi.org/10.1093/bioinformatics/btag488) · *Bioinformatics*
+- [Bayesian optimization for scGPT fine-tuning in single-cell multi-omics](https://doi.org/10.1093/bioinformatics/btag374) · *Bioinformatics*
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+## 2025
+
+- [Risk stratification for gastric cancer using digital pathology](https://doi.org/10.1186/s12967-025-07416-z) · *Journal of Translational Medicine*
+- [Multimodal AI for glioblastoma prognosis](https://doi.org/10.1016/j.compmedimag.2025.102628) · *Computerized Medical Imaging and Graphics*
+- [MLG2Net: Graph learning for drug response prediction in lung cancer cell lines](https://doi.org/10.1007/s10916-025-02182-3) · *Journal of Medical Systems*
+
+## 2024
+
+- [Explainable AI for embryo ploidy prediction](https://doi.org/10.1007/s10815-024-03178-7) · *Journal of Assisted Reproduction and Genetics*
+- [Survival prediction in nasopharyngeal carcinoma using MRI radiomics and clinical data](https://doi.org/10.1007/s10278-024-01109-7) · *Journal of Imaging Informatics in Medicine*
+- [Deep learning for pediatric distal forearm fracture detection](https://doi.org/10.1007/s10278-024-00968-4) · *Journal of Imaging Informatics in Medicine*
