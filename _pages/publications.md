@@ -9,7 +9,7 @@ Selected papers from AIBioMed Lab. For the full list, see [Google Scholar](https
 
 ## 2026
 
-- Nguyen T.L., Le N.Q.K.* (2026). GRASSP: RNA Language Model–Enhanced Graph Attention with Adaptive Gating for RNA–Small Molecule Binding Site Prediction. Bioinformatics, 42(9), btag638. https://doi.org/10.1093/bioinformatics/btag638.
+- Nguyen T.L., Le N.Q.K.* (2026). GRASSP: RNA Language Model–Enhanced Graph Attention with Adaptive Gating for RNA–Small Molecule Binding Site Prediction. *Bioinformatics*, 42(9), btag638. [https://doi.org/10.1093/bioinformatics/btag638](https://doi.org/10.1093/bioinformatics/btag638).
 - [Robust prediction of drug interactions using chemical descriptors](https://doi.org/10.1038/s41746-026-03025-2) · *npj Digital Medicine*
 - [3DICE: Interpretable 3D learning for drug–target interaction prediction](https://doi.org/10.1093/bioinformatics/btag488) · *Bioinformatics*
 - [Bayesian optimization for scGPT fine-tuning in single-cell multi-omics](https://doi.org/10.1093/bioinformatics/btag374) · *Bioinformatics*
