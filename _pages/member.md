@@ -95,6 +95,12 @@ AIBioMed Lab brings together researchers, clinicians, and students from diverse 
 <div class="member-grid">
 
   <div class="member-card">
+    <img src="/images/female.png" alt="蔡慈予 (Kalucia Tsai)">
+    <div class="member-name">蔡慈予 (Kalucia Tsai)</div>
+    <div class="member-role">PhD student, IPCTRM (Nov 2026 intake)</div>
+  </div>
+  
+  <div class="member-card">
     <img src="/images/male.png" alt="Le Quang Dai MD">
     <div class="member-name">Le Quang Dai MD</div>
     <div class="member-role">PhD student, IGPM (Sep 2026 intake)</div>
