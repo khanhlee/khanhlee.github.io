@@ -29,12 +29,10 @@ Follow AIBioMed Lab’s awards, publications, student milestones, and conference
 ### iFUZZY 2026
 {: #ifuzzy-2026}
 
-{% if page.ifuzzy_photo %}
 <figure>
-  <img src="{{ page.ifuzzy_photo | relative_url }}" alt="{{ page.ifuzzy_photo_alt | escape }}" loading="lazy">
+  <img src="{{ /images/news/ifuzzy.jpg | relative_url }}" alt="{{ "AIBioMed Lab presenters at iFUZZY 2026" | escape }}" loading="lazy">
   <figcaption>AIBioMed Lab at iFUZZY 2026.</figcaption>
 </figure>
-{% endif %}
 
 AIBioMed Lab gave three oral presentations at iFUZZY 2026. Each presentation received an award.
 
