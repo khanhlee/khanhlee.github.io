@@ -4,7 +4,7 @@ title: "News & Activities"
 permalink: /news/
 author_profile: true
 # Uncomment after adding the photo to the repository.
-# ifuzzy_photo: /images/news/ifuzzy-2026.jpg
+# ifuzzy_photo: /images/news/ifuzzy.jpg
 # ifuzzy_photo_alt: "AIBioMed Lab presenters at iFUZZY 2026"
 ---
 
