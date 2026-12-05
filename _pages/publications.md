@@ -10,6 +10,8 @@ Selected papers from AIBioMed Lab. For the full list, see [Google Scholar](https
 ## 2026
 
 - Nguyen T.L., Le N.Q.K.* (2026). GRASSP: RNA Language Model–Enhanced Graph Attention with Adaptive Gating for RNA–Small Molecule Binding Site Prediction. *Bioinformatics*, 42(9), btag638. DOI: [10.1093/bioinformatics/btag638](https://doi.org/10.1093/bioinformatics/btag638).
+- Le M.H.N., Nguyen T.H., Li T., Le B.Q.G., Huynh H.H., Raj M., Yang C., Xu M., Vinh T.*, Le N.Q.K.* (2026). Imaging-anchored multiomics in cardiovascular disease: integrating cardiac imaging, bulk, single-cell, and spatial transcriptomics. *Brief Bioinform*, 27(4), bbag365. DOI: [10.1093/bib/bbag365](https://doi.org/10.1093/bib/bbag365).
+- Lam Q.T., Fan F.Y., Wang Y.L., Wu C.Y., Sun Y.S., Vo T.T.T., Kuo H., Kha Q.H., Le M.H.N., Vu G., Le N.Q.K.*, Lee I.T.* (2026). Interpretable Machine Learning for Population-Level Tooth Loss Prediction. *J Dent Res*. 2026;0(0). DOI: [10.1177/00220345261464887](https://doi.org/10.1177/00220345261464887).
 - [Robust prediction of drug interactions using chemical descriptors](https://doi.org/10.1038/s41746-026-03025-2) · *npj Digital Medicine*
 - [3DICE: Interpretable 3D learning for drug–target interaction prediction](https://doi.org/10.1093/bioinformatics/btag488) · *Bioinformatics*
 - [Bayesian optimization for scGPT fine-tuning in single-cell multi-omics](https://doi.org/10.1093/bioinformatics/btag374) · *Bioinformatics*
