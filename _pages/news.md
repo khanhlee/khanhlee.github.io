@@ -3,9 +3,6 @@ layout: single
 title: "News & Activities"
 permalink: /news/
 author_profile: true
-# Uncomment after adding the photo to the repository.
-# ifuzzy_photo: /images/news/ifuzzy.jpg
-# ifuzzy_photo_alt: "AIBioMed Lab presenters at iFUZZY 2026"
 ---
 
 Follow AIBioMed Lab’s awards, publications, student milestones, and conference activities.
@@ -30,7 +27,7 @@ Follow AIBioMed Lab’s awards, publications, student milestones, and conference
 {: #ifuzzy-2026}
 
 <figure>
-  <img src="{{ /images/news/ifuzzy.jpg | relative_url }}" alt="{{ "AIBioMed Lab presenters at iFUZZY 2026" | escape }}" loading="lazy">
+  <img src="/images/news/ifuzzy.jpg" alt="AIBioMed Lab presenters at iFUZZY 2026" loading="lazy">
   <figcaption>AIBioMed Lab at iFUZZY 2026.</figcaption>
 </figure>
 
