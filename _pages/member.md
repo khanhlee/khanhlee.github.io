@@ -186,7 +186,7 @@ AIBioMed Lab brings together researchers, clinicians, and students from diverse 
 
   <div class="member-card">
     <img src="/images/tuan.jpg" alt="Lam Quang Tuan MD PhD">
-    <div class="member-name">Lam Quang Tuan MD</div>
+    <div class="member-name">Lam Quang Tuan MD PhD</div>
     <div class="member-role">DENTAL (graduated in 2026)</div>
   </div>
   
@@ -205,7 +205,7 @@ AIBioMed Lab brings together researchers, clinicians, and students from diverse 
   <div class="member-card">
     <img src="/images/huy.jpg" alt="Nguyen Thanh Huy PhD">
     <div class="member-name">Nguyen Thanh Huy PhD</div>
-    <div class="member-role">PIGPM (graduated in 2026)</div>
+    <div class="member-role">IGPM (graduated in 2026)</div>
   </div>
   
   <div class="member-card">
