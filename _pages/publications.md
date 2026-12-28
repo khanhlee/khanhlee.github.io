@@ -7,9 +7,12 @@ author_profile: true
 
 Selected papers from AIBioMed Lab. For the full list, see [Google Scholar](https://scholar.google.com/citations?user=4c7lOjIAAAJ&hl=en).
 
+## 2027
+
+- Lam Q.T., Fan F.Y., Wang Y.L., Fan F.Y., Peng T.Y., Feng S.W., Vu G., Le M.H.N., Le N.Q.K.\*, Lee I.T.\* (2027). Between-Dentist Variation in Operative Intervention for Suspicious Occlusal Caries Lesions and Estimation of Individual Practice Rates. *J Dent*, 178, 107241. DOI: [10.1016/j.jdent.2026.107241](https://doi.org/10.1016/j.jdent.2026.107241).
+
 ## 2026
 
-- Lam Q.T., Fan F.Y., Wang Y.L., Fan F.Y., Peng T.Y., Feng S.W., Vu G., Le M.H.N., Le N.Q.K.\*, Lee I.T.\* (2026). Between-Dentist Variation in Operative Intervention for Suspicious Occlusal Caries Lesions and Estimation of Individual Practice Rates. *J Dent*. DOI: [10.1016/j.jdent.2026.107241](https://doi.org/10.1016/j.jdent.2026.107241).
 - Nguyen T.L., Le N.Q.K.\* (2026). GRASSP: RNA Language Model–Enhanced Graph Attention with Adaptive Gating for RNA–Small Molecule Binding Site Prediction. *Bioinformatics*, 42(9), btag638. DOI: [10.1093/bioinformatics/btag638](https://doi.org/10.1093/bioinformatics/btag638).
 - Le M.H.N., Nguyen T.H., Li T., Le B.Q.G., Huynh H.H., Raj M., Yang C., Xu M., Vinh T.\*, Le N.Q.K.\* (2026). Imaging-anchored multiomics in cardiovascular disease: integrating cardiac imaging, bulk, single-cell, and spatial transcriptomics. *Brief Bioinform*, 27(4), bbag365. DOI: [10.1093/bib/bbag365](https://doi.org/10.1093/bib/bbag365).
 - Lam Q.T., Fan F.Y., Wang Y.L., Wu C.Y., Sun Y.S., Vo T.T.T., Kuo H., Kha Q.H., Le M.H.N., Vu G., Le N.Q.K.\*, Lee I.T.\* (2026). Interpretable Machine Learning for Population-Level Tooth Loss Prediction. *J Dent Res*. 2026;0(0). DOI: [10.1177/00220345261464887](https://doi.org/10.1177/00220345261464887).
