@@ -185,7 +185,7 @@ AIBioMed Lab brings together researchers, clinicians, and students from diverse 
 <div class="member-grid">
 
   <div class="member-card">
-    <img src="/images/tuan.jpg" alt="Lam Quang Tuan MD">
+    <img src="/images/tuan.jpg" alt="Lam Quang Tuan MD PhD">
     <div class="member-name">Lam Quang Tuan MD</div>
     <div class="member-role">DENTAL (graduated in 2026)</div>
   </div>
