@@ -178,18 +178,18 @@ AIBioMed Lab brings together researchers, clinicians, and students from diverse 
     <div class="member-role">PhD student, IGPM (Sep 2024 intake)</div>
   </div>
 
-  <div class="member-card">
-    <img src="/images/tuan.jpg" alt="Lam Quang Tuan MD">
-    <div class="member-name">Lam Quang Tuan MD</div>
-    <div class="member-role">PhD student, DENTAL (Sep 2024 intake)</div>
-  </div>
-
 </div>
 
 ## Alumni
 
 <div class="member-grid">
 
+  <div class="member-card">
+    <img src="/images/tuan.jpg" alt="Lam Quang Tuan MD">
+    <div class="member-name">Lam Quang Tuan MD</div>
+    <div class="member-role">DENTAL (graduated in 2026)</div>
+  </div>
+  
   <div class="member-card">
     <img src="/images/tuyen.jpg" alt="Nguyen Thi Tuyen PhD">
     <div class="member-name">Nguyen Thi Tuyen PhD</div>
