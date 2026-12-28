@@ -28,6 +28,7 @@ We develop and evaluate AI methods for biomedical discovery and precision medici
 
 ## Latest News
 
+- **December 16, 2026** - Congratulations to **Dr. Lam Quang Tuan** on successfully defending his PhD dissertation and earning his doctoral degree.
 - **iFUZZY 2026** — Our three oral presentations received the Best Paper, Best Student Paper, and Best Oral Presentation awards. [Read the conference recap]({{ '/news/' | relative_url }}#ifuzzy-2026).
 - **2026 Taiwan Open Education Excellence Award** — Our course *AI and Bioinformatics: Genomic Data Analysis* received an Excellence Award.
 - **August 22, 2026** — [GRASSP](https://doi.org/10.1093/bioinformatics/btag638) was published in *Bioinformatics*.
