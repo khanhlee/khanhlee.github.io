@@ -14,6 +14,7 @@ Follow AIBioMed Lab’s awards, publications, student milestones, and conference
 
 ### 2026
 
+- **December 16, 2026** - Congratulations to Dr. Lam Quang Tuan on successfully defending his PhD dissertation and earning his doctoral degree.
 - **iFUZZY 2026** — The team received three awards for presentations on IVF, surgical instrument segmentation, and ECG classification. [See the conference recap](#ifuzzy-2026).
 - **Taiwan Open Education Excellence Award** — Our course *AI and Bioinformatics: Genomic Data Analysis* received an Excellence Award.
 - **August 22** — [GRASSP](https://doi.org/10.1093/bioinformatics/btag638), our study on RNA–small molecule binding site prediction, was published in *Bioinformatics*.
